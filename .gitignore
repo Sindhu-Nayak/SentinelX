@@ -1,0 +1,26 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+
+# Pytest
+.pytest_cache/
+.coverage
+
+# Local SQLite database & WAL artifacts
+sentinelx.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
