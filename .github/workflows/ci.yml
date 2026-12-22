@@ -26,4 +26,6 @@ jobs:
           if [ -f backend/requirements.txt ]; then pip install -r backend/requirements.txt; fi
 
       - name: Run pytest suite
-        run: pytest -v
+        run: pip install pytest
+python -m pytest -v
+
